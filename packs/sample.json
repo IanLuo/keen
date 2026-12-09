@@ -1,0 +1,45 @@
+{
+  "name": "sample",
+  "cards": [
+    {
+      "term": "decompose",
+      "patterns": ["break it into steps", "break this down", "step by step"],
+      "bad": "break it into steps",
+      "good": "decompose",
+      "visual": "amber",
+      "gloss": "Split the job into smaller problems first."
+    },
+    {
+      "term": "few-shot",
+      "patterns": ["give examples", "show examples", "with examples"],
+      "bad": "give examples",
+      "good": "few-shot",
+      "visual": "ink",
+      "gloss": "Put a few input-to-output examples in the prompt."
+    },
+    {
+      "term": "constrain",
+      "patterns": ["less vague", "be specific", "don't be vague"],
+      "bad": "less vague",
+      "good": "constrain",
+      "visual": "line",
+      "gloss": "Name the bound instead of asking for a vibe."
+    },
+    {
+      "term": "role",
+      "patterns": ["act as an expert", "you are an expert", "pretend you are"],
+      "bad": "act as an expert",
+      "good": "role",
+      "visual": "ink",
+      "gloss": "Set who is speaking before the task."
+    },
+    {
+      "term": "verify",
+      "patterns": ["check your work", "double check", "make sure it's right"],
+      "bad": "check your work",
+      "good": "verify",
+      "visual": "amber",
+      "gloss": "Ask for a check against the claim, not a vibe."
+    }
+  ]
+}

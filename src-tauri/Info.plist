@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSAppleEventsUsageDescription</key>
+  <string>Keen returns focus to the app you summoned it from, and pastes sharpened text over a selection when you commit.</string>
+  <key>NSAccessibilityUsageDescription</key>
+  <string>Keen reads the current text selection when you summon it. It does not watch the clipboard.</string>
+</dict>
+</plist>

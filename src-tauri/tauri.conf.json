@@ -1,0 +1,54 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Keen",
+  "version": "0.1.0",
+  "identifier": "com.keen.app",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:1420",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Keen",
+        "width": 600,
+        "height": 320,
+        "minWidth": 520,
+        "minHeight": 260,
+        "maxWidth": 640,
+        "resizable": true,
+        "maximizable": false,
+        "fullscreen": false,
+        "alwaysOnTop": false,
+        "visible": false,
+        "center": false,
+        "decorations": true,
+        "theme": "Light",
+        "backgroundColor": "#f3f0e8",
+        "shadow": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' asset: http://asset.localhost; style-src 'self' 'unsafe-inline'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "resources": ["packs/sample.json"],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "macOS": {
+      "minimumSystemVersion": "11.0",
+      "infoPlist": "Info.plist"
+    }
+  }
+}
